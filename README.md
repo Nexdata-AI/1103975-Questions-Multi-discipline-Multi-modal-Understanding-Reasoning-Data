@@ -1,42 +1,39 @@
-# 1103975-Questions-Multi-discipline-Multi-modal-Understanding-Reasoning-Data
+# 262-Hours-Japanese-Children-Speech-Dataset
 
 ## Description
-103,975 Questions - Multi-discipline Multi-modal Understanding & Reasoning Data, covering six major academic fields such as art, engineering, and medicine, as well as various specialized sub-domains. It includes professional-level mixed text and visual questions (e.g., charts, engineering drawings, and art analysis) that have been quality-checked by specialists.
+This dataset contains approximately 262 hours of Japanese children's speech data collected from 411 speakers aged 6 to 13, including 147,668 scripted utterances with transcriptions. The speakers are categorized into lower-grade (ages 6–9, 179 speakers) and upper-grade (ages 10–13, 232 speakers) groups, with balanced gender distribution. Recordings were collected using smartphones in 16kHz/16bit mono WAV format and include both utterance transcriptions and read-aloud scripts. The dataset is applicable to tasks such as Japanese children's ASR, TTS, speaker recognition, and pronunciation assessment.
 
-For more details, please refer to the link: https://www.nexdata.ai/datasets/llm/1751?source=Github
+For more details, please refer to the link: https://www.nexdata.ai/datasets/speechrecog/2160?source=Github
 
 ## Specifications
 ### Data size
 
-103,975 questions
+411 speakers, approx. 262 hours, 147,668 utterances
 
-### Image resolution
+### Speaker profile
 
-the total image resolution shall be no less than 1300 pixels.
+Japanese children aged 6–13
 
-### Subject categories
+### Device
 
-art, business, science, medicine, history, engineering, biology
+Smartphone
 
-### QA length
+### Data format Audio data format
 
-question length ≥ 10 Chinese characters, and the answer and analysis length ≥ 40 characters
+WAV; transcription format: TSVData
 
-### Collection equipment
+### content
 
-mobile phone, scanner
+Scripted read-aloud speech, categorized into lower-grade (ages 6–9) and upper-grade (ages 10–13)　Annotation content　Utterance transcription, read-aloud Scripts
 
-### Language
+### Accuracy
 
-Chinese
+Character Accuracy Rate 98% or above
 
-### Diversity
+### Application Scenarios
 
-multiple disciplines, multiple image types, multiple types of questions
+ASR, TTS, speaker recognition, pronunciation assessment
 
-### Data format
-
-.jpg, .png, .json
 
 ## Licensing Information
 Commercial License
